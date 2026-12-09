@@ -115,7 +115,7 @@ Progress
 
 ✅ Day 51: Y Complaint Bot
 
-✅ Day 52: Share-a-naan Instagram Follow Bot
+✅ Day 52: Share-a-Naan Instagram Follower Bot
 
 ...  
 🔄 Day 100: Coming soon!  
