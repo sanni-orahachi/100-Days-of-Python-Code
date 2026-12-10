@@ -117,6 +117,8 @@ Progress
 
 ✅ Day 52: Share-a-Naan Instagram Follower Bot
 
+✅ Day 53: Rental Listing Scraper & Data Entry Bot
+
 ...  
 🔄 Day 100: Coming soon!  
 
