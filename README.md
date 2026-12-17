@@ -123,6 +123,8 @@ Progress
 
 ✅ Day 55: URL-Based Higher or Lower Number Guessing Game
 
+✅ Day 56: Name Card Website
+
 ...  
 🔄 Day 100: Coming soon!  
 
