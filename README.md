@@ -125,6 +125,8 @@ Progress
 
 ✅ Day 56: Name Card Website
 
+✅ Day 57: Blog Capstone Project – Templating
+
 ...  
 🔄 Day 100: Coming soon!  
 
